@@ -1,0 +1,261 @@
+body {
+    margin: 0;
+    
+    background: linear-gradient(rgb(19, 1, 36),black,rgb(1, 32, 32));
+}
+
+.header {
+    background-color: rgb(11, 0, 21);
+    display: flex;
+    justify-content:space-between ;
+    height: 60px;
+    border: none;
+    border-bottom: 0.5px solid rgb(33, 32, 32);
+}
+
+.header a{
+    font-family: 'Syne', sans-serif;
+    font-size: 1.25rem;
+    letter-spacing: -0.5px;
+    font-weight: 800;
+    color: rgb(138, 17, 252);
+    text-decoration: none;
+    margin-top: 15px;
+    margin-left: 48px;
+    
+}
+
+.header p{
+    padding: 8px 18px;
+    color:rgb(103, 7, 192);
+    border: 0.5px solid rgb(103, 7, 192);
+    border-radius: 100px;
+    margin-top: 20px;
+    margin-right: 50px;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    transform: scale(0.9);
+}
+
+#x{
+    color: aqua;
+}
+#dcl {
+    color: white;
+}
+
+.glow {
+    color: rgb(7, 214, 214);
+    text-align: center;
+}
+
+.glow h4{
+    border: 1px solid aqua;
+    display: inline-flex;
+    border-radius: 100px;
+    padding:6px 10px;
+    padding-left: 25px;
+    padding-right: 25px;
+    background-color: rgb(12, 242, 242,0.1);
+    text-transform: uppercase;
+    font-size: 0.72rem;
+    letter-spacing: 3px;
+    gap: 8px;
+}
+
+.hero{
+    width: 100%;
+    text-align: center;
+}
+.hero h1 {
+    text-align: center;
+    font-family: 'Syne', sans-serif;
+    color: rgb(103, 7, 192);
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.0;
+    margin-bottom: 24px;
+    transform: scale(1.9);
+    white-space: nowrap;
+}
+
+.hero .line1{
+    color: white;
+    font-size: 3rem;
+}
+.hero .midhero {
+    color: rgb(103, 7, 192);
+    font-size: 3.3rem;
+}
+.hero .line2{
+    color: rgb(7, 151, 151);
+    font-size: 3.2rem;
+}
+
+.section1 p{
+    color: rgb(65, 66, 66);
+    text-align: center;
+    word-spacing: 1px;
+    font-weight: 300;
+    justify-content: center;
+    line-height: 1.5;
+}
+.section2{
+    text-align: center;
+}
+.section2 a{
+    color:white ;
+    text-decoration: none;
+    display: inline-block;
+    border: 1px solid rgb(103, 7, 192);
+    background-color: rgb(103, 7, 192);
+    border-radius: 10px;
+    padding: 8px 8px;
+    transform: scale(1.8);
+    font-family: 'Syne', sans-serif;
+    font-size: 0.72rem;
+    padding-left: 15px;
+    padding-right: 15px;
+
+}
+
+.section2 p{
+    color: rgb(65, 66, 66);
+}
+.section2 a:hover{
+    background-color:rgb(79, 4, 149) ;
+    box-shadow:  0 0 4px rgb(79, 4, 149);
+}
+
+.stats{
+    position: relative;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    z-index: 1;
+    gap: 0;
+    margin: 0 auto 100px;
+    max-width: 700px;
+    border: 1px solid rgb(33, 32, 32);
+    border-radius: 16px;
+    background-color: rgb(10, 2, 16);
+
+}
+
+.stats p {
+    flex:1;
+    padding: 28px 24px;
+    text-align: center;
+    border-right: 1px solid rgb(33, 32, 32);
+}
+
+.stats .stats1a {
+    font-family: 'Syne', sans-serif;
+    color: rgb(79, 4, 149);
+    font-size: 2rem;
+    font-weight: 800;
+    
+}
+
+.stats .stats1b {
+    color: rgb(56, 53, 58);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.stats .stats2a{
+    font-family: 'Syne', sans-serif;
+    color: aqua;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 800;
+}
+.stats .stats2b {
+    color: rgb(56, 53, 58);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.stats .stats3a{
+    font-family: 'Syne', sans-serif;
+    color: rgb(251, 142, 8);
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.stats .stats3b {
+    color: rgb(56, 53, 58);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.lsection {
+    margin-left: 350px;
+}
+
+.lsection h3{
+    color: white;
+    font-family: 'Syne','sans-serif';
+    font-weight: 800;
+    font-size:2rem;
+}
+
+.lsection p{
+    margin-top: -30px;
+    color: rgb(89, 88, 90);
+}
+
+.topics {
+    display: grid;
+    grid-template-columns: repeat(4,200px);
+    gap: 12px;
+    margin-left:350px;
+
+}
+.topics a:hover{
+    background-color: rgb(0, 15, 15);
+    cursor: default;
+    box-shadow: 0 0 4px rgb(0, 15, 15);
+    transform: scale(1.05);
+    border: 1px solid rgb(1, 44, 44);
+}
+.topics a{
+    background: #141421;
+    text-decoration: none;
+    border: 1px solid rgb(89, 88, 90);
+    border-radius: 20px;
+    padding: 15px;
+    transition: all 0.3s ease;
+}
+
+.topics .icon{
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+.topics h3{
+    font-family: 'Syne','sans-serief';
+    color: aliceblue;
+    font-size: 0,85rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+.topics p{
+    color: rgb(101, 101, 101)
+}
+
+.footer hr{
+    border: none;
+    height: 1pt;
+    background-color: rgb(51, 49, 44);
+}
+
+.footer pre {
+    color: rgb(101, 101, 101);
+    text-align: center;
+}
+
+.footer span{
+    color: blueviolet;
+}
